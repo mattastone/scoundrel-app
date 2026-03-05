@@ -1,0 +1,5 @@
+{
+  "name": "Scoundrel",
+  "description": "A single-player roguelike card game played with a standard deck.",
+  "requestFramePermissions": []
+}
